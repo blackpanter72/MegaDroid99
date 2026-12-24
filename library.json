@@ -1,0 +1,41 @@
+{
+  "store": "MegaDroid 999",
+  "tagline": "APK Catalog & 999-in-1",
+  "items": [
+    {
+      "name": "Super Craft Survival 3D PRO (999-in-1)",
+      "description": "Blocky sandbox game with ultra-light graphics, endless survival mode, and ready-to-play maps.",
+      "banner": "https://example.com/images/super-craft-banner.jpg",
+      "youtube_embed": "https://www.youtube.com/embed/VIDEO_ID",
+      "download_url": "https://example.com/apk/super-craft-survival-3d.apk"
+    },
+    {
+      "name": "Subway Runner Turbo HD Lite",
+      "description": "Dash along the tracks dodging trains and obstacles at full speed in this ultra-compact edition.",
+      "banner": "https://example.com/images/subway-runner-banner.jpg",
+      "youtube_embed": "https://www.youtube.com/embed/VIDEO_ID",
+      "download_url": "https://example.com/apk/subway-runner-turbo.apk"
+    },
+    {
+      "name": "Zombie Plants Battle 2014 Ultra",
+      "description": "Defend the yard from endless waves of zombies using upgraded plants and offline mode.",
+      "banner": "https://example.com/images/zombie-plants-banner.jpg",
+      "youtube_embed": "https://www.youtube.com/embed/VIDEO_ID",
+      "download_url": "https://example.com/apk/zombie-plants-battle.apk"
+    },
+    {
+      "name": "Car Drift Simulator Extreme No Ads",
+      "description": "Arcade drift simulator featuring tuned cars, city tracks, and simplified touch controls.",
+      "banner": "https://example.com/images/car-drift-banner.jpg",
+      "youtube_embed": "https://www.youtube.com/embed/VIDEO_ID",
+      "download_url": "https://example.com/apk/car-drift-extreme.apk"
+    },
+    {
+      "name": "Pocket Shooter 32bit Classic",
+      "description": "Fast-paced first-person shooter built to run smoothly even on older hardware.",
+      "banner": "https://example.com/images/pocket-shooter-banner.jpg",
+      "youtube_embed": "https://www.youtube.com/embed/VIDEO_ID",
+      "download_url": "https://example.com/apk/pocket-shooter-32bit.apk"
+    }
+  ]
+}
